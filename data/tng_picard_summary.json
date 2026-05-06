@@ -1,0 +1,7 @@
+{
+  "source_rows": 59750,
+  "picard_rows": 12120,
+  "train_rows": 10908,
+  "eval_rows": 1212,
+  "counterexamples": 22656
+}
